@@ -1,0 +1,51 @@
+body{
+    font-family:  Arial, Helvetica, sans-serif;
+    max-width: 900px;
+    padding: 20px;
+
+    line-height: 1.5;
+    color:black;
+    background-color: azure;
+}
+
+a{
+    margin-right: 12px;
+
+    color: blueviolet;
+    text-decoration: none ;
+}
+
+
+
+a:hover {
+  text-decoration: underline;
+}
+
+button,
+
+input[type="submit"] {
+  padding: 8px 14px;
+
+  background-color: blueviolet;
+  color: blanchedalmond;
+  border: none;
+
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  background-color: blue;
+}
+
+#searchResults > div,
+#watchlistItems > p {
+  background: beige;
+
+  padding: 10px 14px;
+  border-radius: 6px;
+  
+  border: 1px solid beige;
+}
+
