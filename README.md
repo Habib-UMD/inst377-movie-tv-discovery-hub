@@ -1,6 +1,12 @@
 # Movie and Tv show Discovery Hub
 
+## Description
+
 INST-377 web application that could be let users search for Tv show through a node.js/ Express backend powered the TVmaze APi & save shows to be persistent watchlist backed by Supabse.
+
+#Target Browsers
+**Desktop** Googel Chrome, Edge on Windows
+**Mobile:** Safari
 
 ##Feature
 -Multiple pages navigation of across Home (home.html), About (About.html) & watchlist and shows(Shows.html)
@@ -11,21 +17,32 @@ INST-377 web application that could be let users search for Tv show through a no
 
 - Dynamic "Updated " date display formatting with day.js
 
-- Responsive of styling with (style.css)
+- Basic layout & colors in (style.css)
 
-###Tech Stack
+##Tech Stack
 
-** Frontend:** HTML5 CSS3, JavaScript, SweetAlert-2 , Day.js
+**Frontend:** HTML CSS, JavaScript, SweetAlert2 , Day.js
 
-**Backend: ** Node.js, of express (index.js)
+**Backend:** Node.js, of Express (index.js)
 
-** Database and API: ** Supabase, TvMaze API
+**Database and API:** Supabase, TvMaze API
 
-** Deployment: ** Vercel (vercel.json)
+**Hosting:** Vercel (vercel.json)
+
+# Developer Manual
+
+This could be guide for helps another developer to set up run, test, & update this project locally or on vercel.
 
 ## Setup and installation
 
 Clone the respository and install of dependecies:
 
-bash
+## Running Tests
+
+to be test app of locally:
+start of server (node index.js)
+open (http://localhost:3000/Shows.html)
+
+```bash
 npm install
+```
