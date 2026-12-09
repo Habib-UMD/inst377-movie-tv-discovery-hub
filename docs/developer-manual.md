@@ -19,8 +19,9 @@ By create a '.env' file of project root with folder my Supabse credentials:
 
 ```env
 
-SUPABASE_URL=https://lygydtsqwuccxjvcgzvx.supabase.co
-SUPABASE_KEY=sb_publishable_ZdD4puGOk73Qx5c6Z8efKw_t1f4sH7p
+SUPABASE_URL=your_supabase_project_url
+SUPABASE_KEY=your_supabase_publishable_key
+
 ```
 
 
