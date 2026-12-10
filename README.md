@@ -4,11 +4,11 @@
 
 INST-377 web application that could be let users search for Tv show through a node.js/ Express backend powered the TVmaze APi & save shows to be persistent watchlist backed by Supabse.
 
-#Target Browsers
+## Target Browsers
 **Desktop** Googel Chrome, Edge on Windows
 **Mobile:** Safari
 
-##Feature
+## Feature
 -Multiple pages navigation of across Home (home.html), About (About.html) & watchlist and shows(Shows.html)
 
 -LiveTv show search of powered by TVmaze API.
@@ -19,7 +19,7 @@ INST-377 web application that could be let users search for Tv show through a no
 
 - Basic layout & colors in (style.css)
 
-##Tech Stack
+## Tech Stack
 
 **Frontend:** HTML CSS, JavaScript, SweetAlert2 , Day.js
 
@@ -43,6 +43,9 @@ to be test app of locally:
 start of server (node index.js)
 open (http://localhost:3000/Shows.html)
 
-```bash
-npm install
+```bash npm install
 ```
+
+```env
+SUPABASE_URL=your_supabase_project_url
+SUPABASE_KEY=your_supabase_publishable_key

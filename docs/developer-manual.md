@@ -16,5 +16,6 @@ SUPABASE_KEY=your_supabase_publishable_key
 
 2. Make sure Node.js installed, than install the dependecies form 'package.json':
 
+
 ```bash
 npm install
