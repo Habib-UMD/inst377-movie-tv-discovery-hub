@@ -29,6 +29,8 @@ INST-377 web application that could be let users search for Tv show through a no
 
 **Hosting:** Vercel (vercel.json)
 
+
+
 # Developer Manual
 
 This could be guide for helps another developer to set up run, test, & update this project locally or on vercel.
